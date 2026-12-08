@@ -31,11 +31,11 @@ Only the registry API port is published (18141 → 5000).
 
 ## Package contents
 
-The submitted package (`docker-registry-fe2131art.tar.gz`,
+The submitted package (`container-registry-fe2131art.tar.gz`,
 attached to this repository's Releases) follows the TOS 7
 Application Development Guide: `config.ini`,
-`docker-registry-fe2131art.lang`,
-`docker-registry-fe2131art.svg` and `docker-compose.yml` at
+`container-registry-fe2131art.lang`,
+`container-registry-fe2131art.svg` and `docker-compose.yml` at
 the archive root. Rebuild it deterministically with:
 
 ```bash

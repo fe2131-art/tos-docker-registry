@@ -3,13 +3,13 @@
 
 Standalone rebuild of the submitted package, trimmed from the packaging
 pipeline: renders the 4 package files from src/docker-registry/ and packs
-dist/docker-registry/<platform>/docker-registry-fe2131art.tar.gz plus its .sha256
+dist/docker-registry/<platform>/container-registry-fe2131art.tar.gz plus its .sha256
 sidecar, for x86_64 and aarch64. The tar is built deterministically
 (fixed mtime/uid/gid, sorted names, gzip mtime 0), so rebuilding the
 same sources reproduces the submitted sha256 exactly:
 
-  x86_64  21a0b5099962a5fdf444d6da2eda20222b07f50ba1f07683a7a21a45eb9b845e
-  aarch64 c1be71716d3b3257bf1c28c87a48f75bea2e12b3be4e38ba8ceec396cbaf02d7
+  x86_64  8f0409f8209138e9fd6211edcaf61be44c71a30d2f4879be2e6166fbb02b743c
+  aarch64 02f05181a229d61ed2d17a27c6a1d48d87ac070c3295522066cab404d127ac66
 
 Usage:
   python3 build_packages.py [--publisher "Developer Name"]
@@ -32,7 +32,7 @@ SRC = HERE / "src" / "docker-registry"
 DIST = HERE / "dist" / "docker-registry"
 PLATFORMS = ("x86_64", "aarch64")
 
-APP_ID = "docker-registry-fe2131art"
+APP_ID = "container-registry-fe2131art"
 VERSION = "3.1.3"
 HOST_PORT = 18141
 HELP_URL = "https://github.com/distribution/distribution"

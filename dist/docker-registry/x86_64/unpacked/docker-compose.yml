@@ -1,7 +1,7 @@
 version: "3.8"
 
 services:
-  docker-registry-fe2131art:
+  container-registry-fe2131art:
     # Official Docker Registry image, latest stable
     # release v3.1.3 (image tag 3.1.3; the CNCF
     # distribution registry for storing and serving
@@ -15,7 +15,7 @@ services:
     # distribution v3.1.3 release binary (sha256-checked)
     # onto alpine.
     image: registry:3.1.3
-    container_name: docker-registry-fe2131art
+    container_name: container-registry-fe2131art
     hostname: docker-registry
     restart: unless-stopped
     volumes:
@@ -25,7 +25,7 @@ services:
       # in its bundled config. Mounting the TOS data
       # folder there keeps every image in that single
       # folder; back it up with the rest of the NAS data.
-      - /Volume1/DockerAppData/docker-registry-fe2131art/data:/var/lib/registry
+      - /Volume1/DockerAppData/container-registry-fe2131art/data:/var/lib/registry
     # Registry API (the registry listens on port 5000
     # inside the container; its bundled config also
     # opens a debug/metrics listener on 5001, which is
