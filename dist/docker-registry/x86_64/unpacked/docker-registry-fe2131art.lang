@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Docker Registry TOS 7 Docker application.
+# File name MUST be: docker-registry.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry 是为 TerraMaster NAS 打造的私有容器镜像仓库：在本地网络中推送和拉取您自己的 Docker/OCI 镜像。基于官方 Docker Registry 容器镜像打包（Apache License 2.0），单个容器即是完整安装，无需外部数据库；镜像保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。没有内置网页界面，也没有登录：该端口提供仓库 API，任何能访问该端口的人都可以推送和拉取镜像，因此请仅在可信局域网中使用，切勿暴露到互联网。它通过普通 HTTP 提供服务，因此 Docker 客户端必须配置为信任此仓库为不安全的（HTTP）仓库。本包已禁用通过 API 删除镜像。"
+
+[zh-hk]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry 是為 TerraMaster NAS 打造的私有容器映像倉庫：在本地網路中推送和拉取您自己的 Docker/OCI 映像。基於官方 Docker Registry 容器映像打包（Apache License 2.0），單個容器即是完整安裝，無需外部資料庫；映像保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。沒有內置網頁介面，也沒有登入：該連接埠提供倉庫 API，任何能存取該連接埠的人都可以推送和拉取映像，因此請僅在可信區域網路中使用，切勿暴露到網際網路。它透過普通 HTTP 提供服務，因此 Docker 客戶端必須設定為信任此倉庫為不安全的（HTTP）倉庫。本包已停用透過 API 刪除映像。"
+
+[en-us]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry is a private container image registry for your TerraMaster NAS: push and pull your own Docker/OCI images on your local network. Packaged from the official Docker Registry container image (Apache License 2.0), a single container is a complete installation with no external database needed; images are stored in the TOS data folder, so back it up with the rest of your NAS data. There is no built-in web interface and no login: the port serves the registry API, and anyone who can reach it can push and pull images, so use it only on a trusted LAN and never expose it to the internet. It serves plain HTTP, so Docker clients must be configured to trust this registry as an insecure (HTTP) registry. Image deletion through the API is disabled in this package."
+
+[ko-kr]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry는 TerraMaster NAS를 위한 비공개 컨테이너 이미지 레지스트리입니다. 로컬 네트워크에서 자신의 Docker/OCI 이미지를 푸시하고 풀할 수 있습니다. 공식 Docker Registry 컨테이너 이미지(Apache License 2.0)로 패키징되었으며 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. 이미지는 TOS 데이터 폴더에 저장되므로 NAS의 나머지 데이터와 함께 백업하세요. 내장 웹 인터페이스도 로그인도 없습니다. 이 포트는 레지스트리 API를 제공하며, 포트에 접근할 수 있는 누구나 이미지를 푸시하고 풀할 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 일반 HTTP로 제공되므로 Docker 클라이언트에서 이 레지스트리를 안전하지 않은(HTTP) 레지스트리로 신뢰하도록 설정해야 합니다. 이 패키지에서는 API를 통한 이미지 삭제가 비활성화되어 있습니다."
+
+[ja-jp]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry は TerraMaster NAS 向けのプライベートなコンテナイメージレジストリです。ローカルネットワーク上で自分の Docker/OCI イメージをプッシュ・プルできます。公式 Docker Registry コンテナイメージ（Apache License 2.0）を基にパッケージ化し、単一コンテナで完結して外部データベースは不要です。イメージは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。組み込みの Web インターフェースもログインもありません。このポートはレジストリ API を提供し、ポートに到達できる人は誰でもイメージをプッシュ・プルできるため、信頼できる LAN でのみ使い、インターネットに公開しないでください。平文 HTTP のため、Docker クライアント側でこのレジストリを insecure（HTTP）レジストリとして信頼する設定が必要です。本パッケージでは API 経由のイメージ削除は無効化されています。"
+
+[de-de]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry ist eine private Registry für Container-Images für Ihr TerraMaster NAS: Pushen und pullen Sie Ihre eigenen Docker-/OCI-Images in Ihrem lokalen Netzwerk. Paketiert aus dem offiziellen Docker-Registry-Container-Image (Apache License 2.0); ein einzelner Container ist eine vollständige Installation ohne externe Datenbank. Images liegen im TOS-Datenordner — sichern Sie ihn mit den übrigen NAS-Daten. Es gibt keine eingebaute Weboberfläche und keinen Login: Der Port stellt die Registry-API bereit, und jeder, der ihn erreichen kann, kann Images pushen und pullen. Betreiben Sie die App daher nur in einem vertrauenswürdigen LAN und geben Sie sie nie ins Internet frei. Sie nutzt reines HTTP, daher müssen Docker-Clients diese Registry als unsichere (HTTP-)Registry vertrauen. Das Löschen von Images über die API ist in diesem Paket deaktiviert."
+
+[fr-fr]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry est un registre privé d'images de conteneurs pour votre NAS TerraMaster : poussez et récupérez vos propres images Docker/OCI sur votre réseau local. Empaqueté à partir de l'image de conteneur officielle Docker Registry (licence Apache 2.0), un seul conteneur constitue une installation complète sans base de données externe ; les images sont stockées dans le dossier de données TOS, sauvegardez-le donc avec le reste des données du NAS. Il n'y a ni interface web intégrée ni connexion : le port sert l'API du registre, et toute personne pouvant l'atteindre peut pousser et récupérer des images ; utilisez-le donc uniquement sur un LAN de confiance et ne l'exposez jamais à internet. Il fonctionne en HTTP simple, les clients Docker doivent donc être configurés pour faire confiance à ce registre comme registre non sécurisé (HTTP). La suppression d'images via l'API est désactivée dans ce paquet."
+
+[it-it]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry è un registro privato di immagini container per il tuo NAS TerraMaster: invia e scarica le tue immagini Docker/OCI sulla rete locale. Pacchettizzato dall'immagine container ufficiale Docker Registry (licenza Apache 2.0), un singolo container è un'installazione completa senza database esterno; le immagini sono salvate nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. Non ci sono interfaccia web integrata né accesso: la porta serve l'API del registro e chiunque possa raggiungerla può inviare e scaricare immagini, quindi usalo solo su una LAN fidata e non esporlo mai a internet. Funziona in HTTP semplice, quindi i client Docker devono essere configurati per considerare questo registro come registro non sicuro (HTTP). L'eliminazione delle immagini tramite API è disabilitata in questo pacchetto."
+
+[es-es]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry es un registro privado de imágenes de contenedores para tu NAS TerraMaster: sube y descarga tus propias imágenes Docker/OCI en tu red local. Empaquetado desde la imagen de contenedor oficial de Docker Registry (licencia Apache 2.0), un solo contenedor es una instalación completa sin base de datos externa; las imágenes se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de datos del NAS. No hay interfaz web integrada ni inicio de sesión: el puerto sirve la API del registro y cualquiera que pueda llegar a él puede subir y descargar imágenes, así que úsalo solo en una LAN de confianza y nunca lo expongas a internet. Funciona con HTTP simple, por lo que los clientes Docker deben configurarse para confiar en este registro como registro inseguro (HTTP). La eliminación de imágenes mediante la API está desactivada en este paquete."
+
+[hu-hu]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "A Docker Registry privát konténerkép-regisztrációs tár a TerraMaster NAS-hoz: töltse fel és töltse le saját Docker/OCI képeit a helyi hálózaton. A hivatalos Docker Registry konténerképből csomagolva (Apache License 2.0), egyetlen konténer teljes telepítés külső adatbázis nélkül; a képek a TOS adatmappában tárolódnak, ezért készítsen róla biztonsági másolatot a NAS többi adatával együtt. Nincs beépített webes felület és bejelentkezés sem: a port a regisztrációs API-t szolgálja ki, és bárki, aki eléri, képeket tölthet fel és le, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetnek. Sima HTTP-t használ, ezért a Docker-ügyfeleket úgy kell beállítani, hogy megbízzanak ebben a regiszterben mint nem biztonságos (HTTP) regiszterben. A képek API-n keresztüli törlése ebben a csomagban le van tiltva."
+
+[pl-pl]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry to prywatny rejestr obrazów kontenerów dla Twojego NAS TerraMaster: wysyłaj i pobieraj własne obrazy Docker/OCI w sieci lokalnej. Spakowany z oficjalnego obrazu kontenera Docker Registry (licencja Apache 2.0); pojedynczy kontener to kompletna instalacja bez zewnętrznej bazy danych, a obrazy są przechowywane w folderze danych TOS, więc twórz jego kopię zapasową wraz z resztą danych NAS. Nie ma wbudowanego interfejsu WWW ani logowania: port obsługuje API rejestru i każdy, kto może do niego dotrzeć, może wysyłać i pobierać obrazy, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Działa przez zwykłe HTTP, dlatego klienci Docker muszą być skonfigurowani tak, aby ufać temu rejestrowi jako niezabezpieczonemu (HTTP). Usuwanie obrazów przez API jest w tym pakiecie wyłączone."
+
+[tr-tr]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry, TerraMaster NAS'ınız için özel bir konteyner imajı kayıt defteridir: kendi Docker/OCI imajlarınızı yerel ağınızda gönderip çekin. Resmi Docker Registry konteyner imajından paketlenmiştir (Apache License 2.0); tek bir konteyner, harici veritabanı gerektirmeyen eksiksiz bir kurulumdur. İmajlar TOS veri klasöründe saklanır, bu yüzden NAS verilerinin geri kalanıyla birlikte yedekleyin. Yerleşik web arayüzü ve giriş yoktur: port, kayıt defteri API'sini sunar ve porta ulaşabilen herkes imaj gönderip çekebilir; bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. Düz HTTP kullanır, bu nedenle Docker istemcilerinin bu kayıt defterine güvensiz (HTTP) kayıt defteri olarak güvenecek şekilde yapılandırılması gerekir. API üzerinden imaj silme bu pakette devre dışıdır."
+
+[ru-ru]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry — это частный реестр образов контейнеров для вашего NAS TerraMaster: отправляйте и загружайте собственные образы Docker/OCI в локальной сети. Упакован из официального образа контейнера Docker Registry (лицензия Apache 2.0); один контейнер — это полная установка без внешней базы данных, а образы хранятся в папке данных TOS, поэтому делайте её резервную копию вместе с остальными данными NAS. Встроенного веб-интерфейса и входа нет: порт обслуживает API реестра, и любой, кто может до него добраться, может отправлять и загружать образы, поэтому используйте его только в доверенной локальной сети и никогда не открывайте в интернет. Он работает по обычному HTTP, поэтому клиенты Docker должны быть настроены доверять этому реестру как небезопасному (HTTP). Удаление образов через API в этом пакете отключено."
+
+[pt-pt]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "O Docker Registry é um registo privado de imagens de contentores para o seu NAS TerraMaster: envie e obtenha as suas próprias imagens Docker/OCI na rede local. Empacotado a partir da imagem de contentor oficial do Docker Registry (licença Apache 2.0), um único contentor é uma instalação completa sem base de dados externa; as imagens ficam na pasta de dados TOS, por isso faça cópia de segurança juntamente com o resto dos dados do NAS. Não há interface web incorporada nem início de sessão: a porta serve a API do registo e qualquer pessoa que a alcance pode enviar e obter imagens, por isso use-o apenas numa LAN de confiança e nunca o exponha à internet. Funciona em HTTP simples, pelo que os clientes Docker têm de ser configurados para confiar neste registo como registo inseguro (HTTP). A eliminação de imagens através da API está desativada neste pacote."
+
+[cs-cz]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry je soukromý registr obrazů kontejnerů pro váš NAS TerraMaster: odesílejte a stahujte vlastní obrazy Docker/OCI v místní síti. Zabalen z oficiálního obrazu kontejneru Docker Registry (licence Apache 2.0); jediný kontejner je úplná instalace bez externí databáze a obrazy jsou uloženy ve složce dat TOS, takže ji zálohujte se zbytkem dat NAS. Není zde vestavěné webové rozhraní ani přihlášení: port obsluhuje API registru a kdokoli, kdo na něj dosáhne, může obrazy odesílat i stahovat, takže jej používejte pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. Běží přes prosté HTTP, takže klienti Docker musí být nastaveni tak, aby tomuto registru důvěřovali jako nezabezpečenému (HTTP). Mazání obrazů přes API je v tomto balíčku zakázáno."
+
+[da-dk]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry er et privat register til container-images til din TerraMaster NAS: push og pull dine egne Docker-/OCI-images på dit lokale netværk. Pakket fra det officielle Docker Registry-container-image (Apache License 2.0); en enkelt container er en komplet installation uden ekstern database, og images gemmes i TOS-data-mappen, så tag backup af den sammen med resten af NAS-dataene. Der er ingen indbygget webgrænseflade og ingen login: porten betjener register-API'et, og alle, der kan nå den, kan pushe og pulle images, så brug den kun på et betroet LAN og eksponér den aldrig til internettet. Den bruger almindelig HTTP, så Docker-klienter skal konfigureres til at stole på dette register som et usikkert (HTTP-)register. Sletning af images via API'et er deaktiveret i denne pakke."
+
+[nl-nl]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry is een privérepository voor container-images voor uw TerraMaster NAS: push en pull uw eigen Docker-/OCI-images op uw lokale netwerk. Verpakt vanuit de officiële Docker Registry-container-image (Apache License 2.0); één container is een volledige installatie zonder externe database en images worden opgeslagen in de TOS-gegevensmap, dus maak daar een back-up van samen met de rest van de NAS-gegevens. Er is geen ingebouwde webinterface en geen login: de poort bedient de registry-API en iedereen die de poort kan bereiken, kan images pushen en pullen, dus gebruik hem alleen op een vertrouwd LAN en stel hem nooit bloot aan internet. Hij werkt via gewone HTTP, dus Docker-clients moeten worden geconfigureerd om deze registry als onveilige (HTTP-)registry te vertrouwen. Het verwijderen van images via de API is in dit pakket uitgeschakeld."
+
+[nb-no]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry er et privat register for container-images for TerraMaster NAS-en din: push og pull dine egne Docker-/OCI-images på det lokale nettverket. Pakket fra det offisielle Docker Registry-container-imaget (Apache License 2.0); én container er en komplett installasjon uten ekstern database, og images lagres i TOS-datamappen, så ta sikkerhetskopi av den sammen med resten av NAS-dataene. Det er ingen innebygd webgrensesnitt og ingen innlogging: porten betjener register-API-et, og alle som kan nå den, kan pushe og pulle images, så bruk den bare på et pålitelig LAN og eksponer den aldri mot internett. Den bruker vanlig HTTP, så Docker-klienter må konfigureres til å stole på dette registeret som et usikkert (HTTP-)register. Sletting av images via API-et er deaktivert i denne pakken."
+
+[sv-se]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry är ett privat register för container-images för din TerraMaster NAS: pusha och pulla dina egna Docker-/OCI-images på det lokala nätverket. Paketerad från den officiella Docker Registry-container-imagen (Apache License 2.0); en enda container är en komplett installation utan extern databas, och images lagras i TOS-datamappen, så säkerhetskopiera den tillsammans med resten av NAS-data. Det finns inget inbyggt webbgränssnitt och ingen inloggning: porten betjänar register-API:et, och alla som kan nå den kan pusha och pulla images, så använd den bara på ett betrott LAN och exponera den aldrig mot internet. Den använder vanlig HTTP, så Docker-klienter måste konfigureras att lita på detta register som ett osäkert (HTTP-)register. Borttagning av images via API:et är inaktiverad i detta paket."
+
+[el-gr]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Το Docker Registry είναι ένα ιδιωτικό μητρώο εικόνων κοντέινερ για το TerraMaster NAS σας: στείλτε και κατεβάστε τις δικές σας εικόνες Docker/OCI στο τοπικό σας δίκτυο. Συσκευασμένο από την επίσημη εικόνα κοντέινερ Docker Registry (άδεια Apache 2.0), ένα μόνο κοντέινερ είναι πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων· οι εικόνες αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Δεν υπάρχει ενσωματωμένη διεπαφή ιστού ούτε σύνδεση: η θύρα εξυπηρετεί το API του μητρώου και όποιος μπορεί να την φτάσει μπορεί να στείλει και να κατεβάσει εικόνες, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Λειτουργεί με απλό HTTP, επομένως οι πελάτες Docker πρέπει να ρυθμιστούν ώστε να εμπιστεύονται αυτό το μητρώο ως μη ασφαλές (HTTP). Η διαγραφή εικόνων μέσω API είναι απενεργοποιημένη σε αυτό το πακέτο."
+
+[ro-ro]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry este un registru privat de imagini de containere pentru NAS-ul dvs. TerraMaster: trimiteți și descărcați propriile imagini Docker/OCI în rețeaua locală. Ambalat din imaginea oficială de container Docker Registry (licență Apache 2.0), un singur container este o instalare completă fără bază de date externă; imaginile sunt stocate în folderul de date TOS, așa că faceți-i copie de siguranță împreună cu restul datelor NAS. Nu există interfață web încorporată și nici autentificare: portul deservește API-ul registrului, iar oricine îl poate accesa poate trimite și descărca imagini, așa că folosiți-l doar într-un LAN de încredere și nu-l expuneți niciodată la internet. Funcționează prin HTTP simplu, deci clienții Docker trebuie configurați să aibă încredere în acest registru ca registru nesigur (HTTP). Ștergerea imaginilor prin API este dezactivată în acest pachet."
+
+[th-th]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry คือรีจิสทรีอิมเมจคอนเทนเนอร์ส่วนตัวสำหรับ TerraMaster NAS ของคุณ: push และ pull อิมเมจ Docker/OCI ของคุณเองบนเครือข่ายท้องถิ่น บรรจุจากอิมเมจคอนเทนเนอร์ Docker Registry อย่างเป็นทางการ (Apache License 2.0) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก อิมเมจถูกเก็บในโฟลเดอร์ข้อมูล TOS ดังนั้นสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ ไม่มีเว็บอินเทอร์เฟซในตัวและไม่มีการเข้าสู่ระบบ: พอร์ตให้บริการ API ของรีจิสทรี และใครก็ตามที่เข้าถึงพอร์ตได้สามารถ push และ pull อิมเมจได้ ดังนั้นใช้เฉพาะบน LAN ที่เชื่อถือได้และอย่าเปิดสู่อินเทอร์เน็ต ใช้ HTTP ธรรมดา ดังนั้นไคลเอนต์ Docker ต้องตั้งค่าให้เชื่อถือรีจิสทรีนี้เป็นรีจิสทรีที่ไม่ปลอดภัย (HTTP) การลบอิมเมจผ่าน API ถูกปิดใช้งานในแพ็กเกจนี้"
+
+[vi-vn]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry là kho chứa image container riêng tư cho NAS TerraMaster của bạn: đẩy và kéo các image Docker/OCI của riêng bạn trên mạng cục bộ. Được đóng gói từ image container Docker Registry chính thức (Giấy phép Apache 2.0), một container duy nhất là bản cài đặt hoàn chỉnh không cần cơ sở dữ liệu bên ngoài; image được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần dữ liệu NAS còn lại. Không có giao diện web tích hợp và không có đăng nhập: cổng phục vụ API của kho chứa, và bất kỳ ai truy cập được cổng đều có thể đẩy và kéo image, vì vậy chỉ dùng trên LAN đáng tin cậy và không bao giờ mở ra internet. Nó dùng HTTP thuần, vì vậy máy khách Docker phải được cấu hình để tin cậy kho chứa này như kho chứa không an toàn (HTTP). Việc xóa image qua API bị tắt trong gói này."
+
+[id-id]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry adalah registri image kontainer pribadi untuk NAS TerraMaster Anda: push dan pull image Docker/OCI Anda sendiri di jaringan lokal. Dikemas dari image kontainer Docker Registry resmi (Lisensi Apache 2.0), satu kontainer adalah instalasi lengkap tanpa basis data eksternal; image disimpan di folder data TOS, jadi cadangkan bersama data NAS lainnya. Tidak ada antarmuka web bawaan dan tidak ada login: port melayani API registri, dan siapa pun yang dapat menjangkaunya dapat push dan pull image, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Layanan ini memakai HTTP biasa, jadi klien Docker harus dikonfigurasi untuk memercayai registri ini sebagai registri tidak aman (HTTP). Penghapusan image melalui API dinonaktifkan dalam paket ini."
+
+[ar-sa]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry هو سجل خاص لصور الحاويات لجهاز TerraMaster NAS الخاص بك: ادفع واسحب صور Docker/OCI الخاصة بك على شبكتك المحلية. مُعبأ من صورة حاوية Docker Registry الرسمية (ترخيص Apache 2.0)، حاوية واحدة هي تثبيت كامل دون قاعدة بيانات خارجية؛ تُحفظ الصور في مجلد بيانات TOS، لذا انسخه احتياطيًا مع بقية بيانات NAS. لا توجد واجهة ويب مدمجة ولا تسجيل دخول: المنفذ يخدم واجهة برمجة تطبيقات السجل، وأي شخص يمكنه الوصول إليه يمكنه دفع الصور وسحبها، لذا استخدمه فقط على شبكة محلية موثوقة ولا تعرضه أبدًا للإنترنت. يعمل عبر HTTP عادي، لذا يجب تهيئة عملاء Docker للوثوق بهذا السجل كسجل غير آمن (HTTP). حذف الصور عبر واجهة البرمجة معطل في هذه الحزمة."
+
+[he-il]
+name = "Docker Registry"
+auth = "fe2131-art"
+descript = "Docker Registry הוא רישום פרטי של תמונות מכולות עבור ה-NAS של TerraMaster: דחפו ומשכו תמונות Docker/OCI משלכם ברשת המקומית. ארוז מתמונת המכולה הרשמית של Docker Registry (רישיון Apache 2.0), מכולה אחת היא התקנה מלאה ללא מסד נתונים חיצוני; התמונות נשמרות בתיקיית הנתונים של TOS, לכן גבו אותה יחד עם שאר נתוני ה-NAS. אין ממשק אינטרנט מובנה ואין התחברות: היציאה משרתת את ה-API של הרישום, וכל מי שיכול להגיע אליה יכול לדחוף ולמשוך תמונות, לכן השתמשו בה רק ברשת LAN מהימנה ולעולם אל תחשפו אותה לאינטרנט. היא פועלת ב-HTTP רגיל, לכן לקוחות Docker חייבים להיות מוגדרים לבטוח ברישום זה כרישום לא מאובטח (HTTP). מחיקת תמונות דרך ה-API מושבתת בחבילה זו."
