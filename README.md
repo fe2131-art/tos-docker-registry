@@ -1,6 +1,6 @@
 # docker-registry for TOS 7 (TerraMaster App Center package)
 
-A TOS 7 Docker application package for docker-registry 3.1.3-1,
+A TOS 7 Docker application package for docker-registry 3.1.4-1,
 packaged unmodified from the official upstream Docker image.
 Official site: https://github.com/distribution/distribution
 Help / documentation: https://github.com/distribution/distribution
