@@ -3,18 +3,18 @@ version: "3.8"
 services:
   __APP_ID__:
     # Official Docker Registry image, latest stable
-    # release v3.1.3 (image tag 3.1.3; the CNCF
+    # release v3.1.4 (image tag 3.1.4; the CNCF
     # distribution registry for storing and serving
     # Docker/OCI container images, Apache License 2.0,
     # port 5000). This is the Docker Official Image
     # "registry" on Docker Hub: docker-library/
     # official-images library/registry lists tags
-    # 3.1.3/3.1/3/latest for amd64, arm64v8 and more,
+    # 3.1.4/3.1/3/latest for amd64, arm64v8 and more,
     # built from distribution/distribution-library-image,
     # whose Dockerfile downloads the matching
-    # distribution v3.1.3 release binary (sha256-checked)
+    # distribution v3.1.4 release binary (sha256-checked)
     # onto alpine.
-    image: registry:3.1.3
+    image: registry:3.1.4
     container_name: __APP_ID__
     # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
     user: "1000:1000"
