@@ -3,7 +3,7 @@
 import gzip, hashlib, io, json, re, tarfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
-KEY = 'docker-registry'; APP_ID = 'container-registry-fe2131art'; VERSION = '3.1.3-1'
+KEY = 'docker-registry'; APP_ID = 'container-registry-fe2131art'; VERSION = '3.1.4-1'
 HOST_PORT = 18141; PUBLISHER = 'fe2131-art'
 HELP_URL = 'https://github.com/distribution/distribution'; OFFICIAL_URL = 'https://github.com/distribution/distribution'
 CATEGORY = 'Utilities'
